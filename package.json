@@ -22,7 +22,8 @@
 		"groq-sdk": "^0.27.0",
 		"ink": "^6.0.1",
 		"meow": "^11.0.0",
-		"react": "^19.1.0"
+		"react": "^19.1.0",
+		"sqlite3": "^5.1.7"
 	},
 	"devDependencies": {
 		"@sindresorhus/tsconfig": "^3.0.1",
